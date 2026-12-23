@@ -1,3 +1,4 @@
-# Welcome to your Lovable project
+# Spearfish Brewing Company — homepage concept
 
-TODO: Document your project here
+Design concept for Spearfish Brewing Company (Spearfish, South Dakota). Designed and built by Bluluma Design.
+The previous preview is kept on the `legacy` branch for reference only.
