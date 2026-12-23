@@ -251,7 +251,7 @@ html.ld .ld-sheet { display: flex; position: fixed; inset: 0; z-index: 100; poin
 @keyframes ld-bar { to { background-size: 100% 100%; } }
 @keyframes ld-lift { to { transform: translateY(-100%); } }
 
-.rv { opacity: 0; transform: translateY(26px); transition: opacity .8s ease, transform .9s cubic-bezier(.2,.8,.2,1); }
+.rv { opacity: 0; transform: translateY(18px); transition: opacity .45s ease, transform .5s cubic-bezier(.2,.8,.2,1); }
 .rv.in { opacity: 1; transform: none; }
 .rv .sg-fill, .rv.in .sg-fill { transition: width 1.2s cubic-bezier(.2,.8,.2,1) .2s; }
 .rv:not(.in) .sg-fill { width: 0 !important; }

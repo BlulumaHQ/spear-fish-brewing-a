@@ -153,15 +153,15 @@ export function SiteFooter() {
           <div className="grid grid-cols-2 gap-8 text-[16px] leading-[1.75] lg:justify-self-end">
             <div>
               <p className="label mb-3 text-tan">Taproom</p>
-              <a href={FACTS.mapUrl} target="_blank" rel="noopener" className="block no-underline hover:text-lager">{FACTS.street}<br />{FACTS.city}</a>
+              <a href={FACTS.mapUrl} target="_blank" rel="noopener" className="block py-1.5 no-underline hover:text-lager">{FACTS.street}<br />{FACTS.city}</a>
               {HOURS.map((h) => <p key={h.days} className="tnum mt-2 text-mist">{h.days}<br /><span className="text-paper">{h.open} – {h.close}</span></p>)}
             </div>
             <div>
               <p className="label mb-3 text-tan">More</p>
-              {NAV.map((m) => <FakeLink key={m.href} href={m.href} className="block no-underline hover:text-lager">{m.label}</FakeLink>)}
-              <a href={FACTS.shopUrl} target="_blank" rel="noopener" className="block no-underline hover:text-lager">Shop</a>
-              <a href={FACTS.facebook} target="_blank" rel="noopener" className="block no-underline hover:text-lager">Facebook</a>
-              <a href={FACTS.instagram} target="_blank" rel="noopener" className="block no-underline hover:text-lager">Instagram</a>
+              {NAV.map((m) => <FakeLink key={m.href} href={m.href} className="block py-1.5 no-underline hover:text-lager">{m.label}</FakeLink>)}
+              <a href={FACTS.shopUrl} target="_blank" rel="noopener" className="block py-1.5 no-underline hover:text-lager">Shop</a>
+              <a href={FACTS.facebook} target="_blank" rel="noopener" className="block py-1.5 no-underline hover:text-lager">Facebook</a>
+              <a href={FACTS.instagram} target="_blank" rel="noopener" className="block py-1.5 no-underline hover:text-lager">Instagram</a>
             </div>
           </div>
         </div>

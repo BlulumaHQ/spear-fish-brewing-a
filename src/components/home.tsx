@@ -76,7 +76,7 @@ function SightGlass({ b, i }: { b: Beer; i: number }) {
   const [open, setOpen] = useState(false);
   const fill = b.abv === 0 ? 0.04 : Math.min(1, 0.18 + b.abv / 18);
   return (
-    <li className="rv group border-b border-ink/12" style={{ transitionDelay: `${(i % 5) * 60}ms` }}>
+    <li className="rv group border-b border-ink/12" style={{ transitionDelay: `${(i % 3) * 40}ms` }}>
       <button className="grid w-full grid-cols-[1fr_auto] items-center gap-x-6 gap-y-3 py-5 text-left md:grid-cols-[minmax(0,1.1fr)_minmax(0,1.4fr)_auto] md:py-6" aria-expanded={open} onClick={() => setOpen((v) => !v)}>
         <span>
           <span className="block font-display text-[28px] font-semibold uppercase leading-none md:text-[34px]">{b.name}</span>
@@ -201,7 +201,7 @@ function Medals() {
           <p className="font-display text-[150px] font-semibold leading-[0.8] text-ink md:text-[220px]"><Count n={AWARD_ARCHIVE_COUNT} /></p>
           <div className="lg:pb-4">
             <p className="label text-lager-d">Award archive</p>
-            <h2 className="mt-3 max-w-[16ch] text-[46px] md:text-[64px]">Medals from the nation's <span className="text-lager-d">biggest beer competitions.</span></h2>
+            <h2 className="mt-3 max-w-[16ch] text-[46px] md:text-[64px]">Medals and honours from <span className="text-lager-d">the biggest beer competitions.</span></h2>
             <p className="mt-4 max-w-[54ch] text-[17px] text-quiet">Great American Beer Festival, World Beer Cup, US Beer Open, the North American Brewers Association and the International Beer Awards. A few of them:</p>
           </div>
         </div>
